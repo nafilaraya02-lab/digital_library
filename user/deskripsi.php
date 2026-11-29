@@ -73,18 +73,355 @@
         const katalogPerpus = [
             {
                 id: 1,
-                title: '',
-                author: '',
-                genre: '',
-                publisher: '',
-                year: '',
-                pages: '',
-                lang: '',
-                isbn: '',
+                title: 'Anne of Green Gables',
+                author: 'L. M. Montgomery',
+                genre: 'Klasik, Drama',
+                publisher: 'Sweet Cherry Publishing',
+                year: '2018	',
+                pages: '384',
+                lang: 'Inggris',
+                isbn: '9781782264439',
                 rating: '',
-                img: '',
-                desc: '',
+                img: 'd.jpg',
+                desc: 'Kisah Anne, anak yatim piatu yang tinggal bersama keluarga Cuthbert di Green Gables.',
             }
+             {
+                id: 2,
+                title: 'Dracula',
+                author: 'Bram Stoker',
+                genre: 'Horor, Klasik',
+                publisher: 'Penguin Classics',
+                year: '2010',
+                pages: '432',
+                lang: 'Inggris',
+                isbn: '9780143106166',
+                rating: '',
+                img: 's.jpg',
+                desc: 'Kisah Count Dracula, vampir misterius yang membawa teror kepada manusia.',
+            }
+             {
+                id: 3,
+                title: 'And Then There Were None',
+                author: 'Agatha Christie',
+                genre: 'Misteri, Kriminal',
+                publisher: 'Belum terverifikasi',
+                year: '1939',
+                pages: '-',
+                lang: 'Inggris',
+                isbn: '-',
+                rating: '',
+                img: 'i.jpg',
+                desc: 'Sepuluh orang diundang ke sebuah pulau terpencil dan mengalami kejadian misterius.',
+            }
+             {
+                id: 4,
+                title: 'The Jumbies',
+                author: 'Tracey Baptiste',
+                genre: 'Tracey Baptiste',
+                publisher: 'Algonquin Books',
+                year: '2016',
+                pages: '240',
+                lang: 'Inggris',
+                isbn: '9781616205928',
+                rating: '',
+                img: 'h.jpg',
+                desc: 'Kisah Corinne yang menghadapi makhluk mistis dari cerita rakyat Karibia.'
+            }
+             {
+                id: 5,
+                title: 'Incognito',
+                author: 'Windhy Puspitadewi',
+                genre: 'Fantasi, Petualangan',
+                publisher: 'Gramedia Pustaka Utama',
+                year: '2009',
+                pages: '-',
+                lang: 'Indonesia',
+                isbn: '9789792245523',
+                rating: '',
+                img: 'g.jpg',
+                desc: 'Kisah petualangan yang menggabungkan unsur fantasi dan misteri.'
+            }
+              {
+                id: 6,
+                title: 'Marmut Merah Jambu	',
+                author: 'Raditya Dika',
+                genre: 'Komedi, Romansa',
+                publisher: 'Bukune',
+                year: '2010',
+                pages: '228',
+                lang: 'Indonesia',
+                isbn: '9786028066648',
+                rating: '',
+                img: 'o.jpg',
+                desc: 'Kumpulan cerita humor tentang pengalaman cinta dan kehidupan sehari-hari.'
+            }
+             {
+                id: 7,
+                title: 'Misteri Kota Tua',
+                author: 'Yovita Siswati',
+                genre: 'Misteri, Petualangan',
+                publisher: 'KPG',
+                year: '2014	',
+                pages: '158',
+                lang: 'Indonesia',
+                isbn: '9786024817640	',
+                rating: '',
+                img: 'n.jpg',
+                desc: 'Petualangan anak-anak dalam memecahkan misteri di kawasan kota tua.'
+            }
+             {
+                id: 8,
+                title: 'Kisah Tanah Jawa',
+                author: '@kisahtanahjawa',
+                genre: 'Horor, Misteri',
+                publisher: 'GagasMedia',
+                year: '2019',
+                pages: '213',
+                lang: 'Indonesia',
+                isbn: '9789797809331	',
+                rating: '',
+                img: 'r.jpg',
+                desc: 'Membahas kisah mistis, mitos, dan misteri yang berkembang di Tanah Jawa.'
+            }
+             {
+                id: 9,
+                title: 'Matahari',
+                author: 'Tere Liye',
+                genre: 'Fantasi, Petualangan',
+                publisher: 'Gramedia Pustaka Utama',
+                year: '2016',
+                pages: '400	',
+                lang: 'Indonesia',
+                isbn: '9786020332116',
+                rating: '',
+                img: 'f.jpg',
+                desc: 'Petualangan Ali, Raib, dan Seli menjelajahi dunia paralel.'
+            }
+             {
+                id: 10,
+                title: 'Pemrograman Python untuk Pemula',
+                author: 'Sugeng Winardi',
+                genre: 'Pendidikan, Teknologi',
+                publisher: 'Deepublish',
+                year: '2023',
+                pages: '112	',
+                lang: 'Indonesia',
+                isbn: '9786230266362',
+                rating: '',
+                img: 'b.jpg',
+                desc: 'Buku pembelajaran dasar bahasa pemrograman Python untuk pemula.'
+            }
+             {
+                id: 11,
+                title: '3726 MDPL',
+                author: 'Nurwina Sari',
+                genre: 'Romansa, Remaja',
+                publisher: 'Romancious',
+                year: '2024',
+                pages: '280	',
+                lang: 'Indonesia',
+                isbn: '9786233102599',
+                rating: '',
+                img: 'e.jpg',
+                desc: 'Kisah fiksi remaja tentang perjalanan dan perasaan.'
+            }
+             {
+                id: 12,
+                title: 'Fisika Modern: Teori, Soal, dan Pembahasan',
+                author: 'Indrawati Wilujeng',
+                genre: 'Pendidikan, Sains',
+                publisher: 'Deepublish',
+                year: '2022',
+                pages: '122	',
+                lang: 'Indonesia',
+                isbn: '9786230237713',
+                rating: '',
+                img: 'qq.jpg',
+                desc: 'Membahas teori fisika modern, latihan soal, dan pembahasannya.'
+            }
+             {
+                id: 13,
+                title: 'Bahasa Pemrograman Dasar',
+                author: 'Universitas Budi Luhur',
+                genre: 'Pendidikan, Teknologi',
+                publisher: 'Belum terverifikasi',
+                year: '2024',
+                pages: '-',
+                lang: 'Indonesia',
+                isbn: '-',
+                rating: '',
+                img: 'a,jpg',
+                desc: 'Buku pembelajaran tentang dasar-dasar bahasa pemrograman.'
+            }
+              {
+                id: 14,
+                title: 'Cara Pintas Menguasai Pemrograman Berorientasi Objek',
+                author: 'Nohfriadi dkk',
+                genre: 'Pendidikan, Teknologi',
+                publisher: 'Deepublish',
+                year: '-',
+                pages: '-',
+                lang: 'Indonesia',
+                isbn: '-',
+                rating: '',
+                img: 'ff.jpg',
+                desc: 'Membahas konsep dan penerapan pemrograman berorientasi objek.'
+            }
+              {
+                id: 15,
+                title: 'Roro Mendut',
+                author: 'Y.B. Mangunwijaya',
+                genre: 'Sejarah, Romansa',
+                publisher: 'Gramedia',
+                year: '1983',
+                pages: '-',
+                lang: 'Indonesia',
+                isbn: '-',
+                rating: '',
+                img: 'z.jpg',
+                desc: 'Kisah Roro Mendut pada masa Kerajaan Mataram.'
+            }
+              {
+                id: 16,
+                title: 'Love Is a Choice',
+                author: 'Belum diketahui',
+                genre: 'Romansa',
+                publisher: 'RDM Publishers',
+                year: '-',
+                pages: '-',
+                lang: '-',
+                isbn: '-',
+                rating: '',
+                img: 'w.jpg',
+                desc: 'Deskripsi belum ditemukan.'
+            }
+              {
+                id: 17,
+                title: 'Buku Ajar Aritmatika',
+                author: 'Levi Padalulu',
+                genre: 'Pendidikan,Matematika ',
+                publisher: 'Belum terverifikasi',
+                year: '-',
+                pages: '-',
+                lang: 'Indonesia',
+                isbn: '-',
+                rating: '',
+                img: 'bb.jpg',
+                desc: 'Buku pembelajaran mengenai konsep dasar aritmatika.'
+            }
+              {
+                id: 18,
+                title: 'Rindu yang Tak Pernah Sirna',
+                author: 'Nur Dhiya fiqa',
+                genre: 'Romansa',
+                publisher: 'Belum terverifikasi',
+                year: '2024',
+                pages: '-',
+                lang: 'Indonesia',
+                isbn: '-',
+                rating: '',
+                img: 'c.jpg',
+                desc: 'Kisah tentang kerinduan dan perjalanan perasaan.'
+            }
+             {
+                id: 19,
+                title: 'Murder at Midnight Mansion',
+                author: 'Nur Dhiya fiqa',
+                genre: 'Romansa',
+                publisher: 'Belum terverifikasi',
+                year: '2024',
+                pages: '-',
+                lang: 'Indonesia',
+                isbn: '-',
+                rating: '',
+                img: 'k.jpg',
+                desc: 'Kisah tentang kerinduan dan perjalanan perasaan.'
+            }
+             {
+                id: 20,
+                title: 'Misteri Kota Penari Topeng',
+                author: 'Yovita Siswati',
+                genre: 'Misteri, Petualangan',
+                publisher: '-',
+                year: '-',
+                pages: '-',
+                lang: 'Indonesia',
+                isbn: '-',
+                rating: '',
+                img: 'l.jpg',
+                desc: 'Cerita petualangan dengan teka-teki dan misteri kota.'
+            }
+              {
+                id: 21,
+                title: 'The Last Case',
+                author: 'Emily Hawthorne',
+                genre: 'Misteri, Thriller',
+                publisher: '-',
+                year: '-',
+                pages: '-',
+                lang: 'Inggris',
+                isbn: '-',
+                rating: '',
+                img: 'm.jpg',
+                desc: 'Kisah misteri tentang sebuah kasus terakhir.'
+            }
+              {
+                id: 22,
+                title: 'Kumpulan Quotes Mariposa',
+                author: 'Luluk HF',
+                genre: 'Romansa, Remaja',
+                publisher: '-',
+                year: '-',
+                pages: '-',
+                lang: 'Indonesia',
+                isbn: '-',
+                rating: '',
+                img: 'p.jpg',
+                desc: 'Kumpulan kutipan dari cerita Mariposa.'
+            }
+              {
+                id: 23,
+                title: 'Kos Pak Raden (Tiba-tiba Ramdhan)',
+                author: 'Dunia Neptunus',
+                genre: 'Komedi, Fiksi',
+                publisher: '-',
+                year: '-',
+                pages: '-',
+                lang: 'Indonesia',
+                isbn: '-',
+                rating: '',
+                img: 'q.jpg',
+                desc: 'Cerita kehidupan dan kejadian di kos Pak Raden.'
+            }
+              {
+                id: 24,
+                title: 'Kita & Waktu',
+                author: 'Langit & Senja',
+                genre: 'Romansa',
+                publisher: '-',
+                year: '-',
+                pages: '-',
+                lang: 'Indonesia',
+                isbn: '-',
+                rating: '',
+                img: 'u.jpg',
+                desc: 'Cerita tentang hubungan, waktu, dan perjalanan perasaan.'
+            }
+              {
+                id: 25,
+                title: 'Lovers by the Sea',
+                author: 'Mimida isy',
+                genre: 'Romansa',
+                publisher: '-',
+                year: '-',
+                pages: '-',
+                lang: '-',
+                isbn: '-',
+                rating: '',
+                img: 'v.jpg',
+                desc: 'Kisah romansa dengan latar kehidupan di tepi laut.'
+            }
+
         ];
         let bukuAktif = null;
         let dbUlasan = JSON.parse(localStorage.getItem('user_ulasan')) || [];
