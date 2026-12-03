@@ -1,0 +1,246 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #ebebeb;
+    color: #000000;
+}
+
+.top-header {
+    background-color: #021426;
+    color: #ffffff;
+    text-align: center;
+    padding: 26px 15px;
+}
+
+.top-header h2 {
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.sub-header {
+    background-color: #1688f0;
+    min-height: 36px;
+    padding: 6px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.sub-header a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 4px 12px;
+    border-radius: 4px;
+    transition: background-color 0.2s;
+}
+
+.sub-header a:hover,
+.sub-header a.active-nav {
+    background-color: #021426;
+}
+
+.main-content {
+    max-width: 1140px;
+    margin: 28px auto;
+    padding: 0 30px;
+}
+
+.toolbar-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 22px;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.section-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.heart-main {
+    color: #e63946;
+    font-size: 16px;
+}
+
+.section-header h3 {
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.book-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 32px;
+}
+
+.book-card {
+    background-color: #ffffff;
+    padding: 26px 22px 20px;
+    text-align: center;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.fav-badge {
+    position: absolute;
+    top: 10px;
+    right: 12px;
+    color: #e63946;
+    font-size: 18px;
+    font-weight: bold;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.book-card img {
+    width: 165px;
+    height: 240px;
+    object-fit: cover;
+    margin-bottom: 16px;
+    display: block;
+}
+
+.book-title {
+    font-size: 13px;
+    font-weight: 700;
+    color: #000000;
+    margin-bottom: 8px;
+}
+
+.fav-note {
+    color: #555555;
+    font-size: 11px;
+    margin-bottom: 10px;
+}
+
+.card-crud-actions {
+    display: flex;
+    gap: 6px;
+    margin-top: auto;
+}
+
+.btn-navy {
+    background-color: #031527;
+    color: #ffffff;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-navy:hover {
+    background-color: #123456;
+}
+
+.btn-edit {
+    background-color: #f59e0b;
+    color: #ffffff;
+    border: none;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+.btn-delete {
+    background-color: #dc2626;
+    color: #ffffff;
+    border: none;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+.modal-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.45);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    padding: 15px;
+}
+
+.modal-overlay.active {
+    display: flex;
+}
+
+.modal-box {
+    background-color: #b5e2ff;
+    border: 2px solid #7cc4fa;
+    width: 100%;
+    max-width: 460px;
+    padding: 25px;
+    position: relative;
+}
+
+.close-btn {
+    position: absolute;
+    top: 10px;
+    right: 14px;
+    background: none;
+    border: none;
+    font-size: 20px;
+    color: #555555;
+    cursor: pointer;
+}
+
+.crud-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.crud-form h4 {
+    font-size: 15px;
+    margin-bottom: 4px;
+}
+
+.form-label {
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.crud-form input,
+.crud-form select {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #7cc4fa;
+    border-radius: 4px;
+    font-size: 13px;
+}
+
+@media (max-width: 992px) {
+    .book-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 540px) {
+    .book-grid {
+        grid-template-columns: 1fr;
+    }
+}
