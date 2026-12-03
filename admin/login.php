@@ -1,31 +1,55 @@
+<?php
+session_start();
+
+if (isset($_SESSION['role'])) {
+    if ($_SESSION['role'] == 'admin') {
+        header("location:admin/index.php");
+    } else {
+        header("location:user/index.php");
+    }
+    exit;
+}
+?>
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Login</title>
+    <title>Login - Digital School Library</title>
+    <link rel="stylesheet" href="login.css">
 </head>
 <body>
-    <div class="login-container">
-        <div class="login-left">
-            <h1>Digital School <br> Library</h1>
-            <p>A little book, a whole new world</p>
-        </div>
-        <div class="login-right">
-            <form action="catalog.php" method="POST">
-                <h2>Welcome</h2>
-                <p>Login to Explore Library</p>
-                <div class="input-group">
-                    <label for="username">Username</label>
-                    <input type="text" id="username" name="username" placeholder="Enter your username" required>
-                </div>
-                <div class="input-group">
-                    <label for="password">Password</label>
-                    <input type="password" id="password" name="password" placeholder="Enter your password" required>
-                </div>
-                <button type="submit">Login</button>
-            </form>
-        </div>
+
+<div class="login-container">
+    <div class="login-box">
+
+        <h2>Digital School Library</h2>
+        <p>Silakan login untuk melanjutkan</p>
+
+        <?php
+        if (isset($_GET['pesan'])) {
+            echo "<div class='pesan'>Username atau password salah!</div>";
+        }
+        ?>
+
+        <form action="proses_login.php" method="POST">
+
+            <div class="input-group">
+                <label>Username / Email</label>
+                <input type="text" name="username" placeholder="Masukkan username atau email" required>
+            </div>
+
+            <div class="input-group">
+                <label>Password</label>
+                <input type="password" name="password" placeholder="Masukkan password" required>
+            </div>
+
+            <button type="submit" name="login">LOGIN</button>
+
+        </form>
+
     </div>
+</div>
+
 </body>
 </html>

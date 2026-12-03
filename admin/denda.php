@@ -2,7 +2,6 @@
 <?php
 include 'koneksi.php';
 
-// Proses pembayaran denda
 if (isset($_POST['bayar'])) {
     $id = (int) $_POST['id_denda'];
 
